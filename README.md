@@ -19,7 +19,7 @@ Sulu CMS bundle that links blocks in the preview iframe and the admin form in bo
 
 ## Requirements
 
-- PHP 8.2+
+- PHP 8.4+ (required by Sulu 3.1)
 - Sulu CMS 3.1+
 - Symfony 7.0 or 8.0
 
